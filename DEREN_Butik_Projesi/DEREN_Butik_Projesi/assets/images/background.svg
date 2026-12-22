@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf5ef"/>
+      <stop offset="0.55" stop-color="#f8eee9"/>
+      <stop offset="1" stop-color="#f4e8e0"/>
+    </linearGradient>
+    <pattern id="grain" width="44" height="44" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="8" r="0.8" fill="#c9ad9b" opacity=".17"/>
+      <circle cx="32" cy="27" r="0.7" fill="#b99b88" opacity=".12"/>
+      <path d="M15 38l2-1" stroke="#b99b88" stroke-width=".7" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="960" fill="url(#paper)"/>
+  <rect width="960" height="960" fill="url(#grain)"/>
+  <g fill="none" stroke="#c89e91" stroke-width="1.4" opacity=".23">
+    <path d="M-40 220C90 130 82 48 40-22M40 166c44-42 68-43 104-40-14 42-43 62-104 40zM13 113c-30-35-35-63-17-100 33 23 42 51 17 100zM72 65c40-31 69-34 104-15-24 34-56 44-104 15z"/>
+    <path d="M900 1000c-25-112 9-186 72-242m-43 173c-37-7-62-28-81-67 40-7 67 11 81 67zm52-115c-3-40 10-69 43-91 17 40 5 70-43 91z"/>
+    <path d="M735 0c40 54 50 105 29 157m-10-109c-33 6-56 0-80-25 30-22 57-17 80 25zm26 63c35-9 58-1 80 25-31 22-57 16-80-25z"/>
+    <path d="M-50 730c82-10 143 13 186 70m-115-43c-5-38 8-65 39-85 18 37 7 65-39 85zm79 59c35-17 64-13 93 10-25 31-55 31-93-10z"/>
+  </g>
+  <g fill="#d9b7a8" opacity=".23">
+    <circle cx="835" cy="335" r="84"/><circle cx="835" cy="335" r="118" fill="none" stroke="#d9b7a8" stroke-width="1.2"/>
+    <circle cx="155" cy="535" r="54"/><circle cx="155" cy="535" r="83" fill="none" stroke="#d9b7a8" stroke-width="1.2"/>
+  </g>
+</svg>
